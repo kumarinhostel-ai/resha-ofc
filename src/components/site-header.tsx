@@ -28,9 +28,8 @@ export function SiteHeader() {
     <header
       className={cn(
         "fixed inset-x-0 top-0 z-50 transition-all duration-500",
-        scrolled
-          ? "border-b border-rule bg-background/90 backdrop-blur-md"
-          : "border-b border-transparent",
+        "bg-background/85 backdrop-blur-md",
+        scrolled ? "border-b border-rule" : "border-b border-transparent",
       )}
     >
       <div className="mx-auto flex max-w-[1400px] items-center justify-between px-6 py-4 lg:px-10">
