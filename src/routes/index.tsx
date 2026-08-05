@@ -55,7 +55,7 @@ function Home() {
       {/* Hero */}
       <section className="relative px-6 pt-32 pb-0 lg:px-10 lg:pt-40">
         <div className="mx-auto max-w-[1400px]">
-          <div className="grid items-end gap-12 lg:grid-cols-[1.05fr_0.95fr]">
+          <div className="grid items-center gap-12 lg:grid-cols-[1.05fr_0.95fr]">
             <Reveal>
               <p className="eyebrow text-clay">Materials innovation · India</p>
               <h1 className="mt-8 text-[clamp(2.6rem,6.4vw,5.6rem)] leading-[0.98]">
