@@ -95,7 +95,7 @@ function Products() {
       {families.map((family, i) => (
         <section key={family.id} id={family.id} className="border-b border-rule px-6 py-20 lg:px-10 lg:py-28">
           <div className="mx-auto grid max-w-[1400px] items-center gap-14 lg:grid-cols-2">
-            <Reveal className={i % 2 === 1 ? "lg:order-2" : undefined}>
+            <Reveal className={i % 2 === 1 ? "lg:order-2" : ""}>
               <img
                 src={family.img}
                 alt={family.alt}
