@@ -6,7 +6,7 @@ import { NewsletterForm } from "@/components/newsletter-form";
 import { Reveal } from "@/components/reveal";
 
 const searchSchema = z.object({
-  topic: z.enum(["general", "business", "product"]).catch("general"),
+  topic: z.enum(["general", "business", "product"]).catch("general").optional(),
 });
 
 export const Route = createFileRoute("/contact")({
